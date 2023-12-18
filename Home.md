@@ -25,18 +25,18 @@ SD-JWT-JS is a [promise-based](https://javascript.info/promise-basics) SD JWT Cl
 Using npm:
 
 ```bash
-npm install @zhzlabs/sd-jwt
+npm install @hopae/sd-jwt
 ```
 
 Using yarn:
 
 ```bash
-yarn add @zhzlabs/sd-jwt
+yarn add @hopae/sd-jwt
 ```
 
 Using pnpm:
 
 ```bash
-pnpm install @zhzlabs/sd-jwt
+pnpm install @hopae/sd-jwt
 ```
 
